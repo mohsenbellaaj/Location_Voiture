@@ -1,0 +1,329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asus\\source\\repos\\locationvoituree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\ado\\voitureado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:ado\\voitureado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\forms\\formrapport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formrapport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|C:\\Users\\asus\\source\\repos\\locationvoituree\\forms\\formrapport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formrapport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\ado\\locationado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:ado\\locationado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\ado\\clientado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:ado\\clientado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\forms\\formclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|C:\\Users\\asus\\source\\repos\\locationvoituree\\forms\\formclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\forms\\formlocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formlocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\forms\\formvoitures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formvoitures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|C:\\Users\\asus\\source\\repos\\locationvoituree\\forms\\formvoitures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formvoitures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\forms\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|C:\\Users\\asus\\source\\repos\\locationvoituree\\forms\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|C:\\Users\\asus\\source\\repos\\locationvoituree\\forms\\formlocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formlocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\forms\\formlocation.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formlocation.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\ado\\connexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:ado\\connexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\forms\\formprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:forms\\formprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\entities\\voiture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:entities\\voiture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\entities\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:entities\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|c:\\users\\asus\\source\\repos\\locationvoituree\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00F1DDA-CD64-4795-BCFA-A531E44E87C6}|locationvoituree.csproj|solutionrelative:entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "Forms\\FormPrincipal.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormPrincipal.cs",
+              "RelativeToolTip": "Forms\\FormPrincipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:38:20.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientADO.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\ADO\\ClientADO.cs",
+              "RelativeDocumentMoniker": "ADO\\ClientADO.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\ADO\\ClientADO.cs",
+              "RelativeToolTip": "ADO\\ClientADO.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwFcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:04:48.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LocationADO.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\ADO\\LocationADO.cs",
+              "RelativeDocumentMoniker": "ADO\\LocationADO.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\ADO\\LocationADO.cs",
+              "RelativeToolTip": "ADO\\LocationADO.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwJQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:06:13.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormRapport.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormRapport.cs",
+              "RelativeDocumentMoniker": "Forms\\FormRapport.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormRapport.cs [Conception]",
+              "RelativeToolTip": "Forms\\FormRapport.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:28:45.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormClients.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormClients.cs",
+              "RelativeDocumentMoniker": "Forms\\FormClients.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormClients.cs",
+              "RelativeToolTip": "Forms\\FormClients.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAIwJcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:35:45.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VoitureADO.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\ADO\\VoitureADO.cs",
+              "RelativeDocumentMoniker": "ADO\\VoitureADO.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\ADO\\VoitureADO.cs",
+              "RelativeToolTip": "ADO\\VoitureADO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:06:29.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormRapport.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormRapport.cs",
+              "RelativeDocumentMoniker": "Forms\\FormRapport.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormRapport.cs",
+              "RelativeToolTip": "Forms\\FormRapport.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T18:07:29.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormVoitures.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormVoitures.cs",
+              "RelativeDocumentMoniker": "Forms\\FormVoitures.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormVoitures.cs",
+              "RelativeToolTip": "Forms\\FormVoitures.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAIwKIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:44:39.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormLocation.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormLocation.cs",
+              "RelativeDocumentMoniker": "Forms\\FormLocation.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormLocation.cs",
+              "RelativeToolTip": "Forms\\FormLocation.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAUwMcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:20:15.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormLocation.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormLocation.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\FormLocation.Designer.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormLocation.Designer.cs",
+              "RelativeToolTip": "Forms\\FormLocation.Designer.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAIwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:25:48.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Connexion.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\ADO\\Connexion.cs",
+              "RelativeDocumentMoniker": "ADO\\Connexion.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\ADO\\Connexion.cs",
+              "RelativeToolTip": "ADO\\Connexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:00:43.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormPrincipal.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormPrincipal.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\FormPrincipal.Designer.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormPrincipal.Designer.cs",
+              "RelativeToolTip": "Forms\\FormPrincipal.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:31:50.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Entities\\Location.cs",
+              "RelativeDocumentMoniker": "Entities\\Location.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Entities\\Location.cs",
+              "RelativeToolTip": "Entities\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:10:02.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Voiture.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Entities\\Voiture.cs",
+              "RelativeDocumentMoniker": "Entities\\Voiture.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Entities\\Voiture.cs",
+              "RelativeToolTip": "Entities\\Voiture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:11:37.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Entities\\Client.cs",
+              "RelativeDocumentMoniker": "Entities\\Client.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Entities\\Client.cs",
+              "RelativeToolTip": "Entities\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:09:26.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormClients.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormClients.cs",
+              "RelativeDocumentMoniker": "Forms\\FormClients.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormClients.cs [Design]",
+              "RelativeToolTip": "Forms\\FormClients.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:27:43.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormVoitures.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormVoitures.cs",
+              "RelativeDocumentMoniker": "Forms\\FormVoitures.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormVoitures.cs [Conception]",
+              "RelativeToolTip": "Forms\\FormVoitures.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:28:24.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormPrincipal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "Forms\\FormPrincipal.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormPrincipal.cs [Design]",
+              "RelativeToolTip": "Forms\\FormPrincipal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:25:58.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormLocation.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormLocation.cs",
+              "RelativeDocumentMoniker": "Forms\\FormLocation.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\locationvoituree\\Forms\\FormLocation.cs [Conception]",
+              "RelativeToolTip": "Forms\\FormLocation.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:26:01.544Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
